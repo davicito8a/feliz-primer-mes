@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Feliz primer mes, mi amor ♥</title>
+<title>Feliz cumple mes, corazón ♥</title>
 <meta name="description" content="Tienes una carta… ábrela, es para ti ♥">
 <meta property="og:type" content="website">
 <meta property="og:title" content="💌 Tienes una carta">
@@ -91,6 +91,7 @@
   }
   .letter b{font-family:"Great Vibes",cursive;font-weight:400;font-size:calc(var(--w) * .12);color:var(--rose)}
   .letter i{display:block;width:55%;height:2px;margin-top:10px;background:repeating-linear-gradient(90deg,#f3c1cd 0 8px,transparent 8px 12px)}
+  .letter-mono{font-family:"Great Vibes",cursive;font-style:normal;font-size:calc(var(--w) * .075);color:var(--rose-2);margin-top:6px}
   .env-front{
     position:absolute;inset:0;z-index:3;border-radius:12px;background:var(--env-front);
     clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);
@@ -171,6 +172,21 @@
   .msg + .msg{margin-top:12px}
   .msg em{color:var(--rose-deep);font-weight:500}
 
+  .mono{font-family:"Great Vibes",cursive;font-size:2.3rem;line-height:1;color:var(--rose);margin-bottom:8px}
+  .mono span{font-size:1.1rem;vertical-align:middle;color:var(--rose-2);display:inline-block;animation:beat 1.4s ease-in-out infinite}
+
+  .eq-wrap{
+    margin:20px auto 0;max-width:330px;padding:16px 12px 12px;border-radius:16px;
+    background:#fff;border:1px solid rgba(194,24,91,.15);
+    box-shadow:0 10px 24px -16px rgba(194,24,91,.5);
+  }
+  .eq{display:inline-flex;align-items:center;gap:10px;font-size:clamp(1.45rem,6.6vw,1.85rem);color:var(--rose-deep);line-height:1}
+  .lim{display:inline-flex;flex-direction:column;align-items:center;font-weight:600}
+  .lim small{font-size:.6em;margin-top:4px;white-space:nowrap;font-weight:500}
+  .fn{font-style:italic}
+  .inf{font-size:1.45em;color:var(--rose);display:inline-block;animation:beat 2.2s ease-in-out infinite}
+  .eq-note{font-style:italic;font-size:1rem;opacity:.75;margin-top:10px}
+
   .stats-title{margin-top:24px;font-style:italic;font-size:1.1rem;opacity:.85}
   .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 6px}
   .stat{background:#fff;border:1px solid rgba(194,24,91,.15);border-radius:14px;padding:12px 4px 10px}
@@ -220,7 +236,7 @@
       <div class="bob">
         <button class="envelope" id="envelope" aria-label="Abrir la carta">
           <span class="env-back"></span>
-          <span class="letter"><b>Para ti</b><i></i></span>
+          <span class="letter"><b>Para ti</b><i></i><em class="letter-mono">D ♥ G</em></span>
           <span class="env-front"></span>
           <span class="env-side l"></span>
           <span class="env-side r"></span>
@@ -235,26 +251,37 @@
       <span class="corner tl">♥</span><span class="corner tr">♥</span>
       <span class="corner bl">♥</span><span class="corner br">♥</span>
 
-      <p class="eyebrow" style="--i:0">Un mes contigo</p>
-      <h1 style="--i:1">Feliz primer mes,<br>mi amor</h1>
-      <div class="divider" style="--i:2"><span>♥</span></div>
+      <p class="mono" style="--i:0">D <span>♥</span> G</p>
+      <p class="eyebrow" style="--i:1">Un mes contigo</p>
+      <h1 style="--i:2">Feliz cumple mes,<br>corazón</h1>
+      <div class="divider" style="--i:3"><span>♥</span></div>
 
-      <p class="msg" style="--i:3">Hoy cumplimos nuestro primer mes juntos, y no sé cómo pasó tan rápido… pero se siente como si te conociera <em>desde siempre</em>.</p>
-      <p class="msg" style="--i:4">Gracias por cada risa, cada conversación hasta tarde, cada abrazo y por convertir los días normales en <em>algo especial</em>.</p>
+      <p class="msg" style="--i:4">Compartir esto contigo es algo que <em>me llena el corazón</em>. Gracias por estar a mi lado.</p>
+      <p class="msg" style="--i:5">Gracias por estar siempre. Cada momento contigo hace que todo sea más especial, y este cariño no para de crecer… tanto que <em>tiende al infinito</em>:</p>
 
-      <p class="stats-title" style="--i:5">Un mes a tu lado son…</p>
-      <div class="stats" style="--i:6">
+      <div class="eq-wrap" style="--i:6">
+        <div class="eq" role="math" aria-label="El límite, cuando t tiende a infinito, de cariño de t es igual a infinito">
+          <span class="lim">lim<small><i>t</i> → ∞</small></span>
+          <span class="fn">cariño(<i>t</i>)</span>
+          <span>=</span>
+          <span class="inf">∞</span>
+        </div>
+        <p class="eq-note">donde <i>t</i> = cada momento a tu lado</p>
+      </div>
+
+      <p class="stats-title" style="--i:7">Nuestro primer mes fueron…</p>
+      <div class="stats" style="--i:8">
         <div class="stat"><b data-to="30">0</b><small>días</small></div>
         <div class="stat"><b data-to="720">0</b><small>horas</small></div>
         <div class="stat"><b data-to="43200">0</b><small>minutos</small></div>
       </div>
-      <p class="more" style="--i:7">…y quiero muchísimos más. Esto recién comienza.</p>
+      <p class="more" style="--i:9">…y quiero muchísimos más. Esto recién comienza.</p>
 
-      <div style="--i:8"><button class="love-btn" id="loveBtn">Te quiero ♥</button></div>
+      <div style="--i:10"><button class="love-btn" id="loveBtn">Te quiero ♥</button></div>
 
-      <p class="sign" style="--i:9">Con todo mi amor,<b>siempre ♥</b></p>
+      <p class="sign" style="--i:11">Con todo mi amor,<b>D ♥ G</b></p>
 
-      <div style="--i:10"><button class="replay" id="replay">↺ volver a abrir la carta</button></div>
+      <div style="--i:12"><button class="replay" id="replay">↺ volver a abrir la carta</button></div>
     </article>
   </main>
 
